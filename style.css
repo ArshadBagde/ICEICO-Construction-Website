@@ -1,0 +1,754 @@
+/* First Head Section */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.head {
+    display: block;
+    /* position: fixed; */
+    /* position: sticky;
+        top: 0;
+        cursor: pointer; */
+}
+
+.contact-us-bar {
+    text-align: left;
+    font-weight: 500;
+    background-color: gray;
+    border-radius: auto;
+    height: 50px;
+    padding: 0px 10px;
+    margin: 0px 0px;
+}
+
+.contact-us-bar a {
+    color: #0c00ff;
+    text-decoration: none;
+    background-color: transparent;
+    -webkit-text-decoration-skip: objects;
+    margin: 0px 2px;
+    padding: 0px 5px;
+}
+
+.social {
+    margin-top: -20px;
+    margin-bottom: 1rem;
+    padding: 0px 0px;
+}
+
+.social li {
+    display: inline;
+}
+
+.social li img {
+    float: right;
+    display: inline-block;
+    margin: 5px;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+}
+
+
+/* Second Head Section */
+
+.hed {
+    background-color: white;
+    padding: 0px 0px;
+    margin: 0px 0px;
+    width: 1263px;
+    height: 75px;
+}
+
+.navbar {
+    border-radius: 0px;
+    height: 107px;
+    padding: 0px 0px;
+    margin: -5px 0px;
+    width: 1000px;
+}
+
+#logo {
+    margin: 0px 50px;
+    padding: 0px 0px;
+    display: inline-block;
+    float: left;
+    height: 95px;
+    width: 162px;
+    /* border-radius: 50%; */
+}
+
+.navbar ul {
+    overflow: auto;
+}
+
+.navbar li {
+    float: right;
+    list-style: none;
+    margin: 13px 20px;
+    padding-top: 3px;
+}
+
+.navbar li a {
+    padding: 3px 3px;
+    text-decoration: none;
+    color: black;
+}
+
+.navbar li a:hover {
+    color: red;
+}
+
+.navbar input {
+    border: 2px solid black;
+    border-radius: 14px;
+    padding: 3px 17px;
+    width: 150px;
+}
+
+
+/* Testimonial Section */
+
+#testimonials {
+    background-color: rgb(236, 227, 227);
+    height: 100%;
+    width: 100%;
+    border: none;
+    margin: 0px;
+    text-align: center;
+}
+
+.carousel-inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height: 250px;
+    padding: 20px 0px;
+    margin: 20px 0px;
+}
+
+.testimonial-text {
+    font-size: 3rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.testimonial-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    margin: 20px;
+}
+
+#press {
+    background-color: #9e9897;
+    padding-bottom: 3%;
+}
+
+.press-logo {
+    height: 15%;
+    width: 15%;
+    margin: 20px 20px 50px;
+}
+
+
+/* About Section */
+
+.about {
+    width: 100%;
+    border: none;
+    background-color: rgb(237, 236, 224);
+    margin: 0px;
+    height: 1250px;
+    text-align: center;
+}
+
+.vid {
+    color: white;
+    text-align: right;
+    width: 98%;
+    height: 400px;
+    border: none;
+    background-color: black;
+    margin: 13px;
+    /* background-image: url('2.jpg'); */
+    background-repeat: no-repeat;
+    padding: 8px;
+    text-align: center;
+}
+
+.key-points {
+    /* text-align: center; */
+    text-align: justify;
+    float: left;
+    width: 28%;
+    height: 450px;
+    border: none;
+    background-color: sandyblue;
+    margin: 2px 15px;
+    padding: 10px 15px;
+    background-color: white;
+}
+
+.about_pic {
+    float: right;
+    width: 67%;
+    height: 450px;
+    border: none;
+    margin: 1px 1px;
+    padding: 1px 1px;
+    background-color: black;
+    text-align: justify;
+}
+
+.details-about {
+    width: 98%;
+    height: 280px;
+    padding: 0px 0px;
+    margin: 0px 15px;
+    margin-top: 500px;
+    background-color: rgb(237, 236, 224);
+    text-align: left;
+}
+
+
+/* Our services Section */
+
+.services {
+    font-weight: 500;
+    background-color: rgb(240, 244, 243);
+    height: 1300px;
+    padding-top: 40px;
+    margin: 10px 7px;
+    padding: 0px 0px;
+    text-align: center;
+    position: center;
+    width: 1246px;
+}
+
+.s1 {
+    position: relative;
+    width: 384px;
+    height: 384px;
+    padding: 0px;
+    margin: 15px;
+    background-color: rgb(240, 244, 243);
+    float: left;
+    text-align: justify;
+}
+
+.image2 {
+    opacity: 1;
+    display: block;
+    width: 100%;
+    height: 384px;
+    transition: .5s ease;
+    backface-visibility: hidden;
+    border-radius: 10px;
+}
+
+.middle {
+    text-align: justify;
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%)
+}
+
+.s1:hover .image2 {
+    opacity: 0.3;
+}
+
+.s1:hover .middle {
+    opacity: 1;
+}
+
+.text {
+    background-color: #cfedf3;
+    color: black;
+    font-size: 15px;
+    padding: 5px 5px;
+}
+
+
+/* home Section */
+
+
+/* .home {
+    font-weight: 500;
+    background-color: rgb(205, 143, 143);
+    height: 500px;
+    padding-top: 40px;
+    margin: 23px;
+    text-align: center;
+} */
+
+
+/* project Section */
+
+.project {
+    font-weight: 500;
+    background-color: rgb(242, 236, 236);
+    height: 1820px;
+    padding-top: 10px;
+    margin: 0px 0px;
+    text-align: center;
+    color: black;
+}
+
+.head_P {
+    height: 125px;
+    width: 100%;
+    padding: 25px 50px;
+    margin: 0px 0px;
+    background-color: rgb(242, 236, 236);
+}
+
+.body_P {
+    font-weight: 500;
+    background-color: rgb(247, 251, 250);
+    height: 1580px;
+    padding-top: 40px;
+    margin: 23px;
+    text-align: center;
+    position: center;
+}
+
+.s {
+    position: relative;
+    width: 273px;
+    height: 273px;
+    padding: 0px;
+    margin: 15px;
+    background-color: white;
+    float: left;
+    text-align: justify;
+}
+
+.image1 {
+    display: block;
+    width: 100%;
+    height: 272px;
+    border-radius: 50%;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    background-color: #cbd9de;
+    overflow: hidden;
+    width: 100%;
+    height: 0;
+    transition: .5s ease;
+}
+
+.body_P:hover .overlay {
+    bottom: 0;
+    height: 100%;
+}
+
+.text1 {
+    white-space: nowrap;
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+}
+
+
+/* blogs Section */
+
+.Blogs {
+    color: white;
+    font-weight: 500;
+    background-color: black;
+    height: 1300px;
+    padding-top: 40px;
+    margin: 10px 7px;
+    padding: 0px 0px;
+    text-align: center;
+    position: center;
+    width: 1246px;
+}
+
+.s2 {
+    position: relative;
+    width: 384px;
+    height: 384px;
+    padding: 0px;
+    margin: 15px;
+    background-color: red;
+    float: left;
+    text-align: justify;
+}
+
+.image {
+    opacity: 1;
+    display: block;
+    width: 100%;
+    height: 384px;
+    transition: .5s ease;
+    backface-visibility: hidden;
+    border-radius: 25px;
+}
+
+.middle {
+    text-align: justify;
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%)
+}
+
+.s2:hover .image {
+    opacity: 0.3;
+}
+
+.s2:hover .middle {
+    opacity: 1;
+}
+
+.text {
+    background-color: #cfedf3;
+    color: black;
+    font-size: 15px;
+    padding: 5px 5px;
+}
+
+
+/* career Section */
+
+.career {
+    font-weight: 500;
+    background-color: white;
+    height: 450px;
+    width: 1263px;
+    padding-top: 40px;
+    padding: 0px 0px 0px;
+    margin: 0px 0px;
+    text-align: center;
+}
+
+.h1 {
+    padding: 0px 0px 0px;
+    margin: 0px 0px;
+    background-color: rgb(209, 203, 203);
+    height: 50px;
+    width: 1263px;
+    text-align: center;
+}
+
+.b1 {
+    padding: 0px 40px;
+    margin: 20px 0px;
+    background-color: white;
+    height: 400px;
+    width: 1263px;
+    text-align: justify;
+}
+
+
+/* career form */
+
+.career-form {
+    /* float: center; */
+    /* font-weight: 500; */
+    background-color: pink;
+    height: 1090px;
+    width: 800px;
+    padding-top: 40px;
+    padding: 0px 0px;
+    margin: 60px 235px;
+    text-align: center;
+    background-image: url('002.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+}
+
+.heading1 {
+    /* text-align: center; */
+    height: 50px;
+    width: 800px;
+    /* background-color: rgb(238, 233, 233); */
+    margin: 0px;
+    border: 3px;
+    padding: 10px;
+}
+
+.form1 {
+    text-align: left;
+    height: 1100px;
+    width: 800px;
+    margin: 0px;
+    border: 3px;
+    padding: 40px;
+}
+
+h1 {
+    /* text-align: center; */
+}
+
+input,
+textarea {
+    text-align: auto;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    background-color: rgb(238, 233, 233);
+}
+
+input[type=submit] {
+    background-color: #355f6998;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: blue;
+}
+
+
+/* contact us Section */
+
+.contact-us {
+    /* float: right; */
+    /* background-color: rgb(228, 240, 199); */
+    margin: 5px 5px;
+    padding: 10px 10px;
+    /* background-repeat: no-repeat; */
+    /* background-size: auto; */
+    /* background-image: url('52.jpg'); */
+    /* background-repeat: no-repeat; */
+    /* background-attachment: fixed; */
+    /* background-size: cover; */
+    height: 1130px;
+    width: 1258px;
+    background-color: rgb(246, 221, 221);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.myDiv1 {
+    float: left;
+    height: 570px;
+    width: 450px;
+    background-color: rgba(185, 189, 190, 0.523);
+    margin: 0px 0px;
+    border: 4px;
+    padding: 1px;
+}
+
+.heading {
+    text-align: center;
+    height: 70px;
+    width: 450px;
+    background-color: gray;
+    margin: 0px;
+    border: 3px;
+    padding: 10px;
+}
+
+.form {
+    height: 100%;
+    width: 100%;
+    background-color: gray;
+    margin: 0px;
+    border: 3px;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+}
+
+input,
+textarea {
+    text-align: auto;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    background-color: rgb(238, 233, 233);
+}
+
+input[type=submit] {
+    background-color: #355f6998;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #f97d7d;
+}
+
+.myDiv2 {
+    float: right;
+    height: 640px;
+    width: 780px;
+    padding: 0px 0px;
+    margin: 0px 0px;
+    background-color: white;
+}
+
+.myDiv3 {
+    float: bottom;
+    height: 345px;
+    width: 1237px;
+    padding: 10px 0px;
+    margin: 0px 0px;
+    background-color: white;
+    margin-top: 650px;
+}
+
+.contact {
+    height: 251px;
+    width: 1230px;
+    padding: 1px 1px;
+    margin: 1px 3px;
+    background-color: white;
+}
+
+.cont {
+    text-align: center;
+    float: left;
+    height: 240px;
+    width: 403px;
+    padding: 40px 3px;
+    margin: 3px 3px;
+    background-color: white;
+}
+
+.myDiv4 {
+    text-align: center;
+    float: bottom;
+    height: 100px;
+    width: 1237px;
+    padding: 13px 0px;
+    margin: 0px 0px;
+    background-color: white;
+    margin-top: 10px;
+}
+
+
+/* Social Icon */
+
+
+/* .social-1 {}
+
+.fa {
+    padding: 20px;
+    font-size: 30px;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    text-decoration: none;
+    margin: 5px 2px;
+    border-radius: 50%;
+}
+
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+    background: #3B5998;
+    color: white;
+}
+
+.fa-twitter {
+    background: #55ACEE;
+    color: white;
+}
+
+.fa-google {
+    background: #dd4b39;
+    color: white;
+}
+
+.fa-linkedin {
+    background: #007bb5;
+    color: white;
+}
+
+.fa-youtube {
+    background: #bb0000;
+    color: white;
+}
+
+.fa-instagram {
+    background: #125688;
+    color: white;
+} */
+
+
+/* Quick links */
+
+
+/* .QL {
+    width: -1px;
+    height: 141px;
+    margin: 40px 0px;
+    padding: 0px 191px;
+    background-color: rgb(201, 205, 206);
+    text-align: left;
+} */
+
+
+/* Footer Section */
+
+.footer {
+    background-color: rgb(182, 180, 180);
+    height: 60px;
+    width: 1237px;
+    padding: 7px 20px;
+    margin: 0px 17px;
+}
+
+.footer1 {
+    float: left;
+}
+
+.footer2 {
+    float: right;
+}
